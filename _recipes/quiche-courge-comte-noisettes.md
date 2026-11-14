@@ -27,6 +27,6 @@ Pour 4 à 6 personnes.
 ### Étapes
 1. Coupez la courge en morceaux et émincez l'oignon rouge. Assaisonnez-les avec l'huile d'olive, les herbes de Provence, du sel et du poivre. Faites-les rôtir à l'airfryer à 180 °C pendant 18 à 25 min, en remuant à mi-cuisson.
 2. Pendant ce temps, préparez l'appareil à quiche en battant les œufs avec la crème, le lait, du sel et du poivre.
-3. Étalez la moutarde à l'ancienne sur la pâte (feuilletée dans la vidéo), dans le moule.
+3. Étalez la moutarde à l'ancienne sur de la pâte feuilletée, dans le moule.
 4. Ajoutez les légumes rôtis, le comté râpé, puis l'appareil à quiche. Parsemez de noisettes concassées.
 5. Enfournez à 180 °C, chaleur tournante, pour 30 à 35 min.
