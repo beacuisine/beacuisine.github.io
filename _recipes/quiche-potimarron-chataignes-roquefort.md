@@ -4,6 +4,7 @@ title: Quiche potimarron, châtaignes et roquefort
 categories: [main]
 image: /images/quiche-potimarron-chataignes-roquefort.webp
 cook_time: 20 min + 30 à 40 min
+source: https://www.instagram.com/reels/DfHZBUeteLS/
 ---
 
 ### Ingrédients
